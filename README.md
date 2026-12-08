@@ -7,6 +7,8 @@ The objective of this analysis is to transform raw ride-level data into actionab
 
 #### The dashboard is designed with a business-first approach, focusing on clarity, usability, and decision-making support.
 
+![Uber Dashboard](dashboard.png)
+
 ### Business Problem
 Ride-hailing platforms like Uber generate large volumes of operational data. However, without effective visualization, it becomes difficult to answer critical business questions such as:
 How many bookings are successfully completed vs lost?
